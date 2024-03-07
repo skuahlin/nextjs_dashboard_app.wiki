@@ -19,3 +19,7 @@ export default function Page() {
   return <form action={create}>...</form>;
 }
 ```
+
+- After adding data use revalidatePath to ensure everything is up to date
+- Update the [Client-Side Router Cache](https://nextjs.org/docs/app/building-your-application/caching#router-cache)
+- redirect the user after he submitted the data using next.js `redirect` function
